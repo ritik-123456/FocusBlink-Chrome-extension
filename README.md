@@ -41,3 +41,8 @@ We often spend hours in front of screens without blinking enough, leading to *ey
     ├── icon.png            # Extension icon (128x128)
     └── README.md           # Documentation
 
+## 📸 Screenshot
+
+<img width="434" height="152" alt="Screenshot 2025-10-19 174106" src="https://github.com/user-attachments/assets/ae8c30d6-62ab-4ac0-adcc-83d7fbbcd2f2" />
+
+
