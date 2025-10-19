@@ -1,0 +1,16 @@
+{
+    "manifest_version":3,
+    "name":"FocusBlink",
+    "version":"1.0",
+    "description":"Reminds you to blink and relax your eyes every 20 minutes.",
+    "permissions":["notifications","alarms"],
+    "background":{
+        "service_worker":"background.js"
+    },
+    "action":{
+        "default_title":"FocusBlink"
+    },
+    "icons":{
+        "128":"icon.png"
+    }
+}

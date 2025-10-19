@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>FocusBlink</title>
+    <style>
+      body { font-family: Arial; text-align: center; width: 200px; }
+      button { margin: 10px; padding: 6px 12px; background: #0078d7; color: white; border: none; border-radius: 4px; }
+    </style>
+  </head>
+  <body>
+    <h3>👀 FocusBlink</h3>
+    <button id="notify">Test Reminder</button>
+
+    <script>
+      document.getElementById("notify").addEventListener("click", () => {
+        chrome.notifications.create({
+          type: "basic",
+          iconUrl: "icon.png",
+          title: "Blink Now!",
+          message: "Even heroes blink — give your eyes a break!",
+          priority: 2
+        });
+      });
+    </script>
+  </body>
+</html>
